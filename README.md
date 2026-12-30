@@ -1,9 +1,5 @@
 ### 你好，我是 Kelsey 👋
 
-正在轉職 **資料工程師 / 資料分析師 / AI 應用工程師**，專注用 Python 與 SQL 打造穩定的資料管線、數字對得起來的分析報表，以及實用的 AI 產品。
-
-🔭 目前持續深化資料工程（Databricks、PySpark、SQL）與 LLM 應用開發（RAG、agent、FastAPI）。
-
 ---
 
 #### 🛠️ 技術棧
@@ -52,10 +48,6 @@
 <summary>English</summary>
 
 ### Hi, I'm Kelsey 👋
-
-Aspiring **Data Engineer / Data Analyst / AI Application Engineer** focused on building reliable data pipelines, reports whose numbers reconcile, and practical AI products with Python and SQL.
-
-🔭 Currently deepening data engineering (Databricks, PySpark, SQL) and LLM application development (RAG, agents, FastAPI).
 
 ---
 
